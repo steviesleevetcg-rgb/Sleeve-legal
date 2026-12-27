@@ -47,7 +47,7 @@ These only happen when you tap them:
 
 ## 4. Third-party services the app connects to
 
-Looking up cards and viewing My Cards need an internet connection. The life counter works offline. To load card data and images, Draw Up connects directly from your phone to the services below. Each one receives what any website receives from a visitor: your **IP address**, the request (which card, image or search), and technical details such as the app's user-agent Draw Up/ followed by the app version number, plus "(unofficial TCG companion app for Android)". Their own privacy policies apply. We don't control these services or receive anything from them about you.
+Looking up cards and viewing My Cards need an internet connection. The life counter works offline. To load card data and images, Draw Up connects directly from your phone to the services below. Each one receives what any website receives from a visitor: your **IP address**, the request (which card, image or search), and technical details such as the app's user-agent DrawUp/ followed by the app version number, plus "(unofficial TCG companion app for Android)". Their own privacy policies apply. We don't control these services or receive anything from them about you.
 
 | Service | Why | What it receives beyond the IP address and request |
 |---|---|---|
