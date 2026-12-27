@@ -1,4 +1,4 @@
-# Sleeve: TCG Companion
+# Draw Up: TCG Companion
 
 - [Privacy Policy](privacy)
 - [Terms of Use](terms)
